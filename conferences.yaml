@@ -4083,6 +4083,16 @@ history:
     from: 2026-10-15T23:59:00-07:00
     to: 2027-01-10T23:59:00-08:00
     source: deadline-1
+  - deadline: sca-2027-birds-of-a-feather-round-1
+    detected_at: 2026-12-13T23:08:30Z
+    from: 2026-11-30T23:59:00-12:00
+    to: 2026-12-07T23:59:00-12:00
+    source: birds-of-a-feather
+  - deadline: radarconf-2027-regular-paper
+    detected_at: 2026-12-13T23:08:30Z
+    from: 2026-10-31T23:59:00-12:00
+    to: 2026-11-30T23:59:00-12:00
+    source: official
 conflicts:
   - id: dac-2027-research-manuscript-date
     conference: dac
