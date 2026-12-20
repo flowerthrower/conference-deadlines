@@ -75,7 +75,7 @@ conferences:
         edition: "2027"
         status: current
         covers: all
-        verified_at: 2026-09-28T08:00:00Z
+        verified_at: 2026-12-20T22:56:31Z
   - id: dac
     community: Design Automation
     name: DAC
@@ -154,6 +154,14 @@ conferences:
         covers:
           - abstract-registration
         verified_at: 2026-09-28T08:00:00Z
+      - id: workshops-2027
+        url: https://dac.com/2027/program/workshop-call-for-proposals
+        title: Official DAC 2027 workshop call for proposals
+        edition: "2027"
+        status: current
+        covers:
+          - workshop-proposal
+        verified_at: 2026-12-20T22:56:31Z
   - id: ismvl
     community: Design Automation
     name: ISMVL
@@ -244,7 +252,7 @@ conferences:
       tutorial-proposal: Tutorial proposal
     official_sources:
       - id: official
-        url: https://www.isqed.org/English/Conference/Call_for_Papers.html
+        url: https://isqed.org/English/Conference/Call_for_Papers.html
         title: Official ISQED 2027 call for papers
         edition: "2027"
         status: current
@@ -252,7 +260,7 @@ conferences:
           - regular-paper
           - workshop-proposal
           - tutorial-proposal
-        verified_at: 2026-10-26T00:04:50Z
+        verified_at: 2026-12-20T22:56:31Z
       - id: wip
         url: https://www.isqed.org/English/Conference/wip.html
         title: Official ISQED 2027 work-in-progress call
@@ -518,7 +526,7 @@ conferences:
         edition: "2027"
         status: current
         covers: all
-        verified_at: 2026-10-05T08:49:56Z
+        verified_at: 2026-12-20T22:56:31Z
   - id: microtas
     community: Nanotech
     name: μTAS
@@ -738,7 +746,7 @@ conferences:
         status: current
         covers:
           - artifact
-        verified_at: 2026-08-24T05:01:12Z
+        verified_at: 2026-12-20T22:56:31Z
       - id: official-proposals
         url: https://www.asplos-conference.org/asplos2027/call-for-workshops-and-tutorials/
         title: Official ASPLOS 2027 workshop and tutorial call
@@ -807,14 +815,14 @@ conferences:
           - research-paper
         verified_at: 2026-10-19T06:01:39Z
       - id: workshops
-        url: https://www.sc-asia.org/sca2027-call-for-workshop-proposals/
+        url: https://sca27.sc-asia.org/submit/call-for-workshops/
         title: Official SCA 2027 call for workshop proposals
         edition: "2027"
         status: current
         covers:
           - workshop-proposal
           - workshop-paper
-        verified_at: 2026-10-05T08:49:56Z
+        verified_at: 2026-12-20T22:56:31Z
       - id: posters
         url: https://www.sc-asia.org/sca2027-call-for-posters/
         title: Official SCA 2027 call for posters
@@ -915,7 +923,7 @@ conferences:
         covers:
           - abstract-registration
           - research-paper
-        verified_at: 2026-08-27T14:48:38Z
+        verified_at: 2026-12-20T22:56:31Z
       - id: tutorials
         url: https://isc-hpc.com/submissions/tutorial/
         title: Official ISC 2027 tutorial submissions page
@@ -1004,6 +1012,14 @@ conferences:
           - poster
           - tool-demonstration
         verified_at: 2026-09-28T08:00:00Z
+      - id: artifact-2027
+        url: https://2027.splashcon.org/track/splash-2027-artifact-evaluation
+        title: Official SPLASH 2027 artifact evaluation
+        edition: "2027"
+        status: current
+        covers:
+          - artifact
+        verified_at: 2026-12-20T22:56:31Z
   - id: sat
     community: Software Engineering
     name: SAT
@@ -1780,6 +1796,8 @@ conferences:
     aliases:
       - International Conference on Machine Learning and Applications
     monitored_submissions:
+      special-session-paper: Special-session paper
+      workshop-paper: Workshop paper
       regular-paper: Regular paper
       short-paper: Short paper
       special-track-proposal: Special-track proposal
@@ -1809,8 +1827,10 @@ conferences:
         covers:
           - regular-paper
           - special-track-proposal
+          - special-session-paper
+          - workshop-paper
           - workshop-proposal
-        verified_at: 2026-12-13T23:08:30Z
+        verified_at: 2026-12-20T22:56:31Z
   - id: icpp
     community: Super Computing
     name: ICPP
@@ -1845,6 +1865,7 @@ conferences:
     aliases:
       - International Conference on Quantum Physics and Logic
     monitored_submissions:
+      abstract-submission: Abstract submission
       contributed-talk: Contributed talk
       proceedings-paper: Proceedings paper
       poster: Poster
@@ -1862,10 +1883,11 @@ conferences:
         edition: "2027"
         status: current
         covers:
+          - abstract-submission
           - contributed-talk
           - proceedings-paper
           - poster
-        verified_at: 2026-12-13T23:08:30Z
+        verified_at: 2026-12-20T22:56:31Z
   - id: icrera
     community: Energy
     name: ICRERA
@@ -2089,6 +2111,7 @@ conferences:
     aliases:
       - World Conference on Explainable Artificial Intelligence
     monitored_submissions:
+      special-session-paper: Special-session paper
       special-session-proposal: Special-session proposal
       research-paper: Research paper
       late-breaking-result-or-demonstration: Late-breaking result or demonstration
@@ -2101,7 +2124,7 @@ conferences:
         edition: "2027"
         status: current
         covers: all
-        verified_at: 2026-09-28T08:00:00Z
+        verified_at: 2026-12-20T22:56:31Z
 deadlines:
   - id: asp-dac-2027-proposals
     conference: asp-dac
@@ -2200,10 +2223,11 @@ deadlines:
     edition: "2027"
     submissions:
       - phd-forum
-    deadline_at: 2026-11-30T23:59:00-12:00
+    deadline_at: 2026-12-06T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
     content: 2-page extended abstract, excluding references
+    sequence: 1
   - id: hpc-asia-2027-research-paper
     conference: hpc-asia
     edition: "2027"
@@ -2264,12 +2288,12 @@ deadlines:
     edition: "2027"
     submissions:
       - regular-paper
-    deadline_at: 2026-10-25T23:59:00-07:00
-    timezone: US Pacific Time (PDT, UTC-07)
+    deadline_at: 2026-11-17T23:59:00-08:00
+    timezone: US Pacific Time (PST, UTC-08)
     source: official
-    content: 4–10 page manuscript with an abstract of about 200 words
-    sequence: 4
-    notes: The source states midnight US Pacific Time; represented as 23:59 PDT on the stated date.
+    content: 4–8 page manuscript with an abstract of about 200 words
+    sequence: 5
+    notes: The official call states midnight US Pacific Time; represented as 23:59 PST on the stated date.
   - id: isqed-2027-special-session-paper
     conference: isqed
     edition: "2027"
@@ -2348,31 +2372,32 @@ deadlines:
     edition: "2027"
     submissions:
       - special-session-proposal
-    deadline_at: 2027-01-15T23:59:00-12:00
+    deadline_at: 2026-12-22T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
-    sequence: 3
-    notes: No official time was stated; normalized to 23:59 AoE.
+    sequence: 4
+    notes: The official site states the date without a time; normalized to 23:59 AoE.
   - id: ieee-nano-2027-full-paper
     conference: ieee-nano
     edition: "2027"
     submissions:
       - full-paper
-    deadline_at: 2027-03-05T23:59:00-12:00
+    deadline_at: 2027-02-20T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
-    sequence: 3
-    notes: No official time was stated; normalized to 23:59 AoE.
+    sequence: 4
+    notes: The official site states the date without a time; normalized to 23:59 AoE.
   - id: ieee-nano-2027-presentation-only-abstract
     conference: ieee-nano
     edition: "2027"
     submissions:
       - presentation-only-abstract
-    deadline_at: 2027-04-08T23:59:00-12:00
+    deadline_at: 2027-04-01T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
     content: One-page abstract using the official word template; tables and figures may fit within the page
-    notes: No official time was stated; normalized to 23:59 AoE. Final abstract modifications are due May 30, 2027.
+    notes: The official site states the date without a time; normalized to 23:59 AoE.
+    sequence: 1
   - id: mdpi-iecb-2027-abstract
     conference: mdpi-biosensors
     edition: "2027"
@@ -2401,10 +2426,20 @@ deadlines:
     submissions:
       - artifact
     label: Artifact — summer cycle
-    deadline_at: 2027-01-07T23:59:00-12:00
+    deadline_at: 2026-12-29T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: artifact
     content: Artifact abstract and paper PDF with Artifact Appendix
+    sequence: 1
+  - id: asplos-2027-summer-artifact-kick-the-tires
+    conference: asplos
+    edition: "2027"
+    submissions:
+      - artifact
+    label: Artifact kick-the-tires — summer cycle
+    deadline_at: 2027-01-08T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: artifact
   - id: asplos-2027-workshop-tutorial-proposal
     conference: asplos
     edition: "2027"
@@ -2495,11 +2530,12 @@ deadlines:
     submissions:
       - abstract-registration
     label: Research paper — abstract registration
-    deadline_at: 2026-12-14T23:59:00-12:00
+    deadline_at: 2026-12-21T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: research-paper
     content: 250-word abstract
     notes: No official time was stated; normalized to 23:59 AoE.
+    sequence: 1
   - id: isc-2027-research-paper
     conference: isc
     edition: "2027"
@@ -2888,18 +2924,21 @@ deadlines:
     edition: "2027"
     submissions:
       - workshop-proposal
-    deadline_at: 2026-09-17T23:59:00-12:00
+    deadline_at: 2026-10-01T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: workshops
     content: PDF proposal with workshop scope, organizers, structure, and selection plan
+    sequence: 1
   - id: sca-2027-workshop-paper
     conference: sca
     edition: "2027"
     submissions:
       - workshop-paper
-    deadline_at: 2026-11-24T23:59:00-12:00
+    deadline_at: 2027-01-04T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: workshops
+    sequence: 1
+    notes: The conference timeline is extended; individual workshop deadlines may differ.
   - id: sca-2027-tutorial-proposal
     conference: sca
     edition: "2027"
@@ -3137,6 +3176,16 @@ deadlines:
     timezone: AoE (UTC-12)
     source: official-2027
     notes: The official page states February 19, 2027 without a time; normalized to 23:59 AoE.
+    content: 5–12 page paper using EPTCS style
+    sequence: 1
+  - id: qpl-2027-abstract-submission
+    conference: qpl
+    edition: "2027"
+    submissions:
+      - abstract-submission
+    deadline_at: 2027-02-12T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official-2027
   - id: sea-2027-abstract-registration
     conference: sea
     edition: "2027"
@@ -3194,6 +3243,23 @@ deadlines:
     timezone: US Pacific Time (PDT, UTC-07)
     source: official-2027
     sequence: 2
+    content: Up to 8 pages in IEEE double-column format
+  - id: icmla-2027-special-session-paper
+    conference: icmla
+    edition: "2027"
+    submissions:
+      - special-session-paper
+    deadline_at: 2027-06-20T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official-2027
+  - id: icmla-2027-workshop-paper
+    conference: icmla
+    edition: "2027"
+    submissions:
+      - workshop-paper
+    deadline_at: 2027-05-15T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official-2027
   - id: icpp-2027-regular-paper
     conference: icpp
     edition: "2027"
@@ -3614,6 +3680,48 @@ deadlines:
     deadline_at: 2026-11-06T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
+  - id: xai-2027-research-paper
+    conference: xai
+    edition: "2027"
+    submissions:
+      - research-paper
+    deadline_at: 2027-02-01T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official
+  - id: xai-2027-special-session-paper
+    conference: xai
+    edition: "2027"
+    submissions:
+      - special-session-paper
+    deadline_at: 2027-02-01T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official
+  - id: xai-2027-late-breaking-result
+    conference: xai
+    edition: "2027"
+    submissions:
+      - late-breaking-result-or-demonstration
+    label: Late-breaking result
+    deadline_at: 2027-03-20T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official
+  - id: xai-2027-demonstration
+    conference: xai
+    edition: "2027"
+    submissions:
+      - late-breaking-result-or-demonstration
+    label: Demonstration
+    deadline_at: 2027-04-10T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official
+  - id: xai-2027-doctoral-proposal
+    conference: xai
+    edition: "2027"
+    submissions:
+      - doctoral-proposal
+    deadline_at: 2027-04-07T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official
   - id: fdg-2027-metadata
     conference: fdg
     edition: "2027"
@@ -3863,34 +3971,30 @@ deadlines:
       - special-track-proposal
     deadline_at: 2027-03-08T23:59:00-07:00
     timezone: US Pacific Time (PDT, UTC-07)
-    source: deadline-1
-    placeholder:
-      based_on_edition: "2026"
-      based_on_deadline_at: 2026-03-08T23:59:00-07:00
+    source: official-2027
+    sequence: 1
   - id: oopsla-2027-round-1-artifact
     conference: oopsla
     edition: "2027"
     submissions:
       - artifact
     label: Artifact — round 1
-    deadline_at: 2027-02-05T23:59:00-12:00
+    deadline_at: 2027-01-26T23:59:00-12:00
     timezone: AoE (UTC-12)
-    source: artifacts-2026
-    placeholder:
-      based_on_edition: "2026"
-      based_on_deadline_at: 2026-02-05T23:59:00-12:00
+    source: artifact-2027
+    content: Stable artifact URL with DOI
+    sequence: 1
   - id: oopsla-2027-round-2-artifact
     conference: oopsla
     edition: "2027"
     submissions:
       - artifact
     label: Artifact — round 2
-    deadline_at: 2027-07-23T23:59:00-12:00
+    deadline_at: 2027-08-03T23:59:00-12:00
     timezone: AoE (UTC-12)
-    source: artifacts-2026
-    placeholder:
-      based_on_edition: "2026"
-      based_on_deadline_at: 2026-07-23T23:59:00-12:00
+    source: artifact-2027
+    content: Stable artifact URL with DOI
+    sequence: 1
   - id: oopsla-2027-poster
     conference: oopsla
     edition: "2027"
@@ -3924,6 +4028,15 @@ deadlines:
     timezone: US Pacific Time (PST, UTC-08)
     source: pavilion-proposal
     content: Title, 250-word abstract, topic area, and organizer/presenter information
+  - id: dac-2027-workshop-proposal
+    conference: dac
+    edition: "2027"
+    submissions:
+      - workshop-proposal
+    deadline_at: 2026-11-18T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: workshops-2027
+    content: 500-word abstract and organizer details; supplementary PDF
   - id: tqc-2027-talk
     conference: tqc
     edition: "2027"
@@ -4093,6 +4206,51 @@ history:
     from: 2026-10-31T23:59:00-12:00
     to: 2026-11-30T23:59:00-12:00
     source: official
+  - deadline: ieee-nano-2027-special-session-proposal
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2027-01-15T23:59:00-12:00
+    to: 2026-12-22T23:59:00-12:00
+    source: official
+  - deadline: ieee-nano-2027-full-paper
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2027-03-05T23:59:00-12:00
+    to: 2027-02-20T23:59:00-12:00
+    source: official
+  - deadline: ieee-nano-2027-presentation-only-abstract
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2027-04-08T23:59:00-12:00
+    to: 2027-04-01T23:59:00-12:00
+    source: official
+  - deadline: isc-2027-research-paper-abstract
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2026-12-14T23:59:00-12:00
+    to: 2026-12-21T23:59:00-12:00
+    source: research-paper
+  - deadline: date-2027-phd-forum
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2026-11-30T23:59:00-12:00
+    to: 2026-12-06T23:59:00-12:00
+    source: official
+  - deadline: isqed-2027-regular-paper
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2026-10-25T23:59:00-07:00
+    to: 2026-11-17T23:59:00-08:00
+    source: official
+  - deadline: sca-2027-workshop-proposal
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2026-09-17T23:59:00-12:00
+    to: 2026-10-01T23:59:00-12:00
+    source: workshops
+  - deadline: sca-2027-workshop-paper
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2026-11-24T23:59:00-12:00
+    to: 2027-01-04T23:59:00-12:00
+    source: workshops
+  - deadline: asplos-2027-summer-artifact
+    detected_at: 2026-12-20T22:56:31Z
+    from: 2027-01-07T23:59:00-12:00
+    to: 2026-12-29T23:59:00-12:00
+    source: artifact
 conflicts:
   - id: dac-2027-research-manuscript-date
     conference: dac

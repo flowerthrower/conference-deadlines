@@ -159,8 +159,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:date-2027-paper-registration@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:3
 SUMMARY:DATE 2027 — Paper registration (title\, abstract\, and co-autho
  rs)
@@ -171,7 +171,7 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Paper registra
   complete author list\n\nNotes: 23:59 AoE means the cutoff is 14:00 on th
  e following day in Central European summer time (CEST\, UTC+2)\, or 13:00
   in winter (CET\, UTC+1).\n\nOfficial source: https://www.date-conference
- .com/call-for-papers\nVerified: 2026-09-28T08:00:00Z
+ .com/call-for-papers\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -194,27 +194,9 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sca-2027-workshop-proposal@conference-deadlines
-DTSTAMP:20261005T084956Z
-LAST-MODIFIED:20261005T084956Z
-SEQUENCE:0
-SUMMARY:SupercomputingAsia 2027 — Workshop proposal
-DTSTART;VALUE=DATE:20260917
-DTEND;VALUE=DATE:20260918
-DESCRIPTION:Community: Super Computing\nSubmission type: Workshop proposa
- l\nContent: PDF proposal with workshop scope\, organizers\, structure\, a
- nd selection plan\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the fo
- llowing day in Central European summer time (CEST\, UTC+2)\, or 13:00 in 
- winter (CET\, UTC+1).\n\nOfficial source: https://www.sc-asia.org/sca2027
- -call-for-workshop-proposals/\nVerified: 2026-10-05T08:49:56Z
-URL:https://www.sc-asia.org/sca2027-call-for-workshop-proposals/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:date-2027-full-paper@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:3
 SUMMARY:DATE 2027 — Full paper
 DTSTART;VALUE=DATE:20260920
@@ -224,7 +206,7 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Full paper\nCo
   call marks this deadline as firm. 23:59 AoE means the cutoff is 14:00 on
   the following day in Central European summer time (CEST\, UTC+2)\, or 13
  :00 in winter (CET\, UTC+1).\n\nOfficial source: https://www.date-confere
- nce.com/call-for-papers\nVerified: 2026-09-28T08:00:00Z
+ nce.com/call-for-papers\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -407,6 +389,24 @@ DESCRIPTION:Community: Sensors\nSubmission type: Workshop or tutorial pro
  n\nOfficial source: https://radarconf2027.org/\nVerified: 2026-09-28T08:0
  0:00Z
 URL:https://radarconf2027.org/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sca-2027-workshop-proposal@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:SupercomputingAsia 2027 — Workshop proposal
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+DESCRIPTION:Community: Super Computing\nSubmission type: Workshop proposa
+ l\nContent: PDF proposal with workshop scope\, organizers\, structure\, a
+ nd selection plan\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the fo
+ llowing day in Central European summer time (CEST\, UTC+2)\, or 13:00 in 
+ winter (CET\, UTC+1).\n\nOfficial source: https://sca27.sc-asia.org/submi
+ t/call-for-workshops/\nVerified: 2026-12-20T22:56:31Z
+URL:https://sca27.sc-asia.org/submit/call-for-workshops/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -673,8 +673,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:date-2027-focus-session-proposal@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:DATE 2027 — Focus-session proposal (panel or hot-topic session)
 DTSTART;VALUE=DATE:20261018
@@ -684,15 +684,15 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Focus-session
  ng the topic\, speakers\, and format\n\nNotes: 23:59 AoE means the cutoff
   is 14:00 on the following day in Central European summer time (CEST\, UT
  C+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: https://www.
- date-conference.com/call-for-papers\nVerified: 2026-09-28T08:00:00Z
+ date-conference.com/call-for-papers\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:date-2027-tutorial-proposal@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:DATE 2027 — Tutorial proposal
 DTSTART;VALUE=DATE:20261018
@@ -702,15 +702,15 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Tutorial propo
  enters\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day
   in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET
  \, UTC+1).\n\nOfficial source: https://www.date-conference.com/call-for-p
- apers\nVerified: 2026-09-28T08:00:00Z
+ apers\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:date-2027-workshop-proposal@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:DATE 2027 — Workshop proposal
 DTSTART;VALUE=DATE:20261018
@@ -720,15 +720,15 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Workshop propo
   23:59 AoE means the cutoff is 14:00 on the following day in Central Euro
  pean summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOf
  ficial source: https://www.date-conference.com/call-for-papers\nVerified:
-  2026-09-28T08:00:00Z
+  2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:date-2027-multi-partner-project-abstract@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:DATE 2027 — Multi-partner project — abstract
 DTSTART;VALUE=DATE:20261018
@@ -738,7 +738,7 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Multi-partner
  uirements.\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following
   day in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter 
  (CET\, UTC+1).\n\nOfficial source: https://www.date-conference.com/call-f
- or-papers\nVerified: 2026-09-28T08:00:00Z
+ or-papers\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -764,8 +764,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:isqed-2027-workshop-tutorial-proposal@conference-deadlines
-DTSTAMP:20261026T000450Z
-LAST-MODIFIED:20261026T000450Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:5
 SUMMARY:ISQED 2027 — Workshop or tutorial proposal
 DTSTART;VALUE=DATE:20261022
@@ -776,9 +776,9 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Workshop or tu
  /tutorial proposals are due no later than October 22\, 2026\, without a t
  ime\; normalized to 23:59 AoE. 23:59 AoE means the cutoff is 14:00 on the
   following day in Central European summer time (CEST\, UTC+2)\, or 13:00 
- in winter (CET\, UTC+1).\n\nOfficial source: https://www.isqed.org/Englis
- h/Conference/Call_for_Papers.html\nVerified: 2026-10-26T00:04:50Z
-URL:https://www.isqed.org/English/Conference/Call_for_Papers.html
+ in winter (CET\, UTC+1).\n\nOfficial source: https://isqed.org/English/Co
+ nference/Call_for_Papers.html\nVerified: 2026-12-20T22:56:31Z
+URL:https://isqed.org/English/Conference/Call_for_Papers.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -821,26 +821,9 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:isqed-2027-regular-paper@conference-deadlines
-DTSTAMP:20261026T000450Z
-LAST-MODIFIED:20261026T000450Z
-SEQUENCE:4
-SUMMARY:ISQED 2027 — Regular paper
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-DESCRIPTION:Community: Design Automation\nSubmission type: Regular paper\
- nContent: 4–10 page manuscript with an abstract of about 200 words\n\nN
- otes: The source states midnight US Pacific Time\; represented as 23:59 P
- DT on the stated date.\n\nOfficial source: https://www.isqed.org/English/
- Conference/Call_for_Papers.html\nVerified: 2026-10-26T00:04:50Z
-URL:https://www.isqed.org/English/Conference/Call_for_Papers.html
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:date-2027-multi-partner-project-paper@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:DATE 2027 — Multi-partner project — full paper
 DTSTART;VALUE=DATE:20261025
@@ -850,7 +833,7 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Multi-partner
  age\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day in
   Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, 
  UTC+1).\n\nOfficial source: https://www.date-conference.com/call-for-pape
- rs\nVerified: 2026-09-28T08:00:00Z
+ rs\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1014,8 +997,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:xai-2027-special-session-proposal@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:XAI World Conference 2027 — Special-session proposal
 DTSTART;VALUE=DATE:20261106
@@ -1025,7 +1008,7 @@ DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Special-
  ments.\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day
   in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET
  \, UTC+1).\n\nOfficial source: https://xaiworldconference.com/2027/import
- ant-dates/\nVerified: 2026-09-28T08:00:00Z
+ ant-dates/\nVerified: 2026-12-20T22:56:31Z
 URL:https://xaiworldconference.com/2027/important-dates/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1179,6 +1162,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:isqed-2027-regular-paper@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:5
+SUMMARY:ISQED 2027 — Regular paper
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+DESCRIPTION:Community: Design Automation\nSubmission type: Regular paper\
+ nContent: 4–8 page manuscript with an abstract of about 200 words\n\nNo
+ tes: The official call states midnight US Pacific Time\; represented as 2
+ 3:59 PST on the stated date.\n\nOfficial source: https://isqed.org/Englis
+ h/Conference/Call_for_Papers.html\nVerified: 2026-12-20T22:56:31Z
+URL:https://isqed.org/English/Conference/Call_for_Papers.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:dac-2027-research-manuscript@conference-deadlines
 DTSTAMP:20260914T101955Z
 LAST-MODIFIED:20260914T101955Z
@@ -1236,6 +1236,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:dac-2027-workshop-proposal@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:DAC 2027 — Workshop proposal
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+DESCRIPTION:Community: Design Automation\nSubmission type: Workshop propo
+ sal\nContent: 500-word abstract and organizer details\; supplementary PDF
+ \n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day in Ce
+ ntral European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC
+ +1).\n\nOfficial source: https://dac.com/2027/program/workshop-call-for-p
+ roposals\nVerified: 2026-12-20T22:56:31Z
+URL:https://dac.com/2027/program/workshop-call-for-proposals
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ecoop-2027-round-1-paper@conference-deadlines
 DTSTAMP:20260818T114939Z
 LAST-MODIFIED:20260818T114939Z
@@ -1274,27 +1292,9 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sca-2027-workshop-paper@conference-deadlines
-DTSTAMP:20261005T084956Z
-LAST-MODIFIED:20261005T084956Z
-SEQUENCE:0
-SUMMARY:SupercomputingAsia 2027 — Workshop paper
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-DESCRIPTION:Community: Super Computing\nSubmission type: Workshop paper\n
- Content: See the official source for submission requirements.\n\nNotes: 2
- 3:59 AoE means the cutoff is 14:00 on the following day in Central Europe
- an summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOffi
- cial source: https://www.sc-asia.org/sca2027-call-for-workshop-proposals/
- \nVerified: 2026-10-05T08:49:56Z
-URL:https://www.sc-asia.org/sca2027-call-for-workshop-proposals/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:date-2027-late-breaking-result@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:DATE 2027 — Late-breaking result
 DTSTART;VALUE=DATE:20261129
@@ -1304,7 +1304,7 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Late-breaking
  ly page\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following da
  y in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CE
  T\, UTC+1).\n\nOfficial source: https://www.date-conference.com/call-for-
- papers\nVerified: 2026-09-28T08:00:00Z
+ papers\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1324,24 +1324,6 @@ DESCRIPTION:Community: Super Computing\nSubmission type: Poster — round
  Official source: https://hpcasia2027.org/2027/pages_submission/schedule.v
  m\nVerified: 2026-10-19T06:01:39Z
 URL:https://hpcasia2027.org/2027/pages_submission/schedule.vm
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:date-2027-phd-forum@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
-SEQUENCE:0
-SUMMARY:DATE 2027 — PhD forum
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DESCRIPTION:Community: Design Automation\nSubmission type: PhD forum\nCon
- tent: 2-page extended abstract\, excluding references\n\nNotes: 23:59 AoE
-  means the cutoff is 14:00 on the following day in Central European summe
- r time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial sou
- rce: https://www.date-conference.com/call-for-papers\nVerified: 2026-09-2
- 8T08:00:00Z
-URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1536,6 +1518,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:date-2027-phd-forum@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:DATE 2027 — PhD forum
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+DESCRIPTION:Community: Design Automation\nSubmission type: PhD forum\nCon
+ tent: 2-page extended abstract\, excluding references\n\nNotes: 23:59 AoE
+  means the cutoff is 14:00 on the following day in Central European summe
+ r time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial sou
+ rce: https://www.date-conference.com/call-for-papers\nVerified: 2026-12-2
+ 0T22:56:31Z
+URL:https://www.date-conference.com/call-for-papers
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:isca-2027-industry-abstract-registration@conference-deadlines
 DTSTAMP:20261026T000450Z
 LAST-MODIFIED:20261026T000450Z
@@ -1632,27 +1632,27 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:isc-2027-research-paper-abstract@conference-deadlines
-DTSTAMP:20260827T144838Z
-LAST-MODIFIED:20260827T144838Z
-SEQUENCE:0
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
 SUMMARY:ISC High Performance 2027 — Research paper — abstract registr
  ation
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
 DESCRIPTION:Community: Super Computing\nSubmission type: Research paper 
  — abstract registration\nContent: 250-word abstract\n\nNotes: No offici
  al time was stated\; normalized to 23:59 AoE. 23:59 AoE means the cutoff 
  is 14:00 on the following day in Central European summer time (CEST\, UTC
  +2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: https://isc-h
- pc.com/submissions/research-paper/\nVerified: 2026-08-27T14:48:38Z
+ pc.com/submissions/research-paper/\nVerified: 2026-12-20T22:56:31Z
 URL:https://isc-hpc.com/submissions/research-paper/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:isc-2027-research-paper@conference-deadlines
-DTSTAMP:20260827T144838Z
-LAST-MODIFIED:20260827T144838Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:ISC High Performance 2027 — Research paper
 DTSTART;VALUE=DATE:20261221
@@ -1662,8 +1662,27 @@ DESCRIPTION:Community: Super Computing\nSubmission type: Research paper\n
  al time was stated\; normalized to 23:59 AoE. 23:59 AoE means the cutoff 
  is 14:00 on the following day in Central European summer time (CEST\, UTC
  +2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: https://isc-h
- pc.com/submissions/research-paper/\nVerified: 2026-08-27T14:48:38Z
+ pc.com/submissions/research-paper/\nVerified: 2026-12-20T22:56:31Z
 URL:https://isc-hpc.com/submissions/research-paper/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-nano-2027-special-session-proposal@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:4
+SUMMARY:IEEE NANO 2027 — Special-session proposal
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+DESCRIPTION:Community: Nanotech\nSubmission type: Special-session proposa
+ l\nContent: See the official source for submission requirements.\n\nNotes
+ : The official site states the date without a time\; normalized to 23:59 
+ AoE. 23:59 AoE means the cutoff is 14:00 on the following day in Central 
+ European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n
+ \nOfficial source: https://2027.ieeenano.org/\nVerified: 2026-12-20T22:56
+ :31Z
+URL:https://2027.ieeenano.org/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1682,6 +1701,43 @@ DESCRIPTION:Community: Super Computing\nSubmission type: Poster — round
  Official source: https://hpcasia2027.org/2027/pages_submission/schedule.v
  m\nVerified: 2026-10-19T06:01:39Z
 URL:https://hpcasia2027.org/2027/pages_submission/schedule.vm
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:asplos-2027-summer-artifact@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:ASPLOS 2027 — Artifact — summer cycle
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DESCRIPTION:Community: Computer Architecture\nSubmission type: Artifact 
+ — summer cycle\nContent: Artifact abstract and paper PDF with Artifact 
+ Appendix\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following d
+ ay in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (C
+ ET\, UTC+1).\n\nOfficial source: https://www.asplos-conference.org/asplos
+ 2027/artifact-evaluation/\nVerified: 2026-12-20T22:56:31Z
+URL:https://www.asplos-conference.org/asplos2027/artifact-evaluation/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sca-2027-workshop-paper@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:SupercomputingAsia 2027 — Workshop paper
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DESCRIPTION:Community: Super Computing\nSubmission type: Workshop paper\n
+ Content: See the official source for submission requirements.\n\nNotes: T
+ he conference timeline is extended\; individual workshop deadlines may di
+ ffer. 23:59 AoE means the cutoff is 14:00 on the following day in Central
+  European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\
+ n\nOfficial source: https://sca27.sc-asia.org/submit/call-for-workshops/\
+ nVerified: 2026-12-20T22:56:31Z
+URL:https://sca27.sc-asia.org/submit/call-for-workshops/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1723,19 +1779,19 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:asplos-2027-summer-artifact@conference-deadlines
-DTSTAMP:20260824T050112Z
-LAST-MODIFIED:20260824T050112Z
+UID:asplos-2027-summer-artifact-kick-the-tires@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
-SUMMARY:ASPLOS 2027 — Artifact — summer cycle
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-DESCRIPTION:Community: Computer Architecture\nSubmission type: Artifact 
- — summer cycle\nContent: Artifact abstract and paper PDF with Artifact 
- Appendix\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following d
- ay in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (C
- ET\, UTC+1).\n\nOfficial source: https://www.asplos-conference.org/asplos
- 2027/artifact-evaluation/\nVerified: 2026-08-24T05:01:12Z
+SUMMARY:ASPLOS 2027 — Artifact kick-the-tires — summer cycle
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:Community: Computer Architecture\nSubmission type: Artifact k
+ ick-the-tires — summer cycle\nContent: See the official source for subm
+ ission requirements.\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the
+  following day in Central European summer time (CEST\, UTC+2)\, or 13:00 
+ in winter (CET\, UTC+1).\n\nOfficial source: https://www.asplos-conferenc
+ e.org/asplos2027/artifact-evaluation/\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.asplos-conference.org/asplos2027/artifact-evaluation/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1942,24 +1998,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ieee-nano-2027-special-session-proposal@conference-deadlines
-DTSTAMP:20261005T084956Z
-LAST-MODIFIED:20261005T084956Z
-SEQUENCE:3
-SUMMARY:IEEE NANO 2027 — Special-session proposal
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-DESCRIPTION:Community: Nanotech\nSubmission type: Special-session proposa
- l\nContent: See the official source for submission requirements.\n\nNotes
- : No official time was stated\; normalized to 23:59 AoE. 23:59 AoE means 
- the cutoff is 14:00 on the following day in Central European summer time 
- (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: ht
- tps://2027.ieeenano.org/\nVerified: 2026-10-05T08:49:56Z
-URL:https://2027.ieeenano.org/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sca-2027-poster-round-2@conference-deadlines
 DTSTAMP:20260906T220057Z
 LAST-MODIFIED:20260906T220057Z
@@ -2000,8 +2038,8 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:date-2027-university-fair@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
 SUMMARY:DATE 2027 — University Fair submission
 DTSTART;VALUE=DATE:20270115
@@ -2011,7 +2049,7 @@ DESCRIPTION:Community: Design Automation\nSubmission type: University Fai
  s.\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day in 
  Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, U
  TC+1).\n\nOfficial source: https://www.date-conference.com/call-for-paper
- s\nVerified: 2026-09-28T08:00:00Z
+ s\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.date-conference.com/call-for-papers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -2130,6 +2168,24 @@ TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:oopsla-2027-round-1-artifact@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:OOPSLA 2027 — Artifact — round 1
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DESCRIPTION:Community: Software Engineering\nSubmission type: Artifact 
+ — round 1\nContent: Stable artifact URL with DOI\n\nNotes: 23:59 AoE me
+ ans the cutoff is 14:00 on the following day in Central European summer t
+ ime (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source
+ : https://2027.splashcon.org/track/splash-2027-artifact-evaluation\nVerif
+ ied: 2026-12-20T22:56:31Z
+URL:https://2027.splashcon.org/track/splash-2027-artifact-evaluation
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:isca-2027-workshop-tutorial-proposal@conference-deadlines
 DTSTAMP:20260928T080000Z
 LAST-MODIFIED:20260928T080000Z
@@ -2183,6 +2239,42 @@ DESCRIPTION:Community: Transportation\nSubmission type: Workshop paper\nC
  Verified: 2026-08-27T14:48:38Z
 URL:https://ieee-iv.org/2027/intelligent-vehicles-symposium-2027-perth-au
  stralia/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:xai-2027-research-paper@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:XAI World Conference 2027 — Research paper
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Research
+  paper\nContent: See the official source for submission requirements.\n\n
+ Notes: 23:59 AoE means the cutoff is 14:00 on the following day in Centra
+ l European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).
+ \n\nOfficial source: https://xaiworldconference.com/2027/important-dates/
+ \nVerified: 2026-12-20T22:56:31Z
+URL:https://xaiworldconference.com/2027/important-dates/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:xai-2027-special-session-paper@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:XAI World Conference 2027 — Special-session paper
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Special-
+ session paper\nContent: See the official source for submission requiremen
+ ts.\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day in
+  Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, 
+ UTC+1).\n\nOfficial source: https://xaiworldconference.com/2027/important
+ -dates/\nVerified: 2026-12-20T22:56:31Z
+URL:https://xaiworldconference.com/2027/important-dates/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2246,28 +2338,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:oopsla-2027-round-1-artifact@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
-SEQUENCE:0
-SUMMARY:OOPSLA 2027 (PLACEHOLDER) — Artifact — round 1
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-DESCRIPTION:Community: Software Engineering\nSubmission type: Artifact 
- — round 1\nContent: See the official source for submission requirements
- .\n\nNotes: PLACEHOLDER: projected from the official 2026 deadline at 202
- 6-02-05T23:59:00-12:00\; this is not a confirmed 2027 date and the offici
- al source below is historical. 23:59 AoE means the cutoff is 14:00 on the
-  following day in Central European summer time (CEST\, UTC+2)\, or 13:00 
- in winter (CET\, UTC+1).\n\nOfficial source: https://conf.researchr.org/t
- rack/splash-2026/splash-2026-artifact-evaluation\nVerified: 2026-09-28T08
- :00:00Z
-URL:https://conf.researchr.org/track/splash-2026/splash-2026-artifact-eva
- luation
-TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:sca-2027-poster-pdf@conference-deadlines
 DTSTAMP:20260906T220057Z
 LAST-MODIFIED:20260906T220057Z
@@ -2318,6 +2388,24 @@ DESCRIPTION:Community: Programming Languages\nSubmission type: Technical
  T\, UTC+1).\n\nOfficial source: https://2027.ecoop.org/track/ecoop-2027-t
  echnical-papers\nVerified: 2026-08-18T11:49:39Z
 URL:https://2027.ecoop.org/track/ecoop-2027-technical-papers
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:qpl-2027-abstract-submission@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:QPL 2027 — Abstract submission
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DESCRIPTION:Community: Quantum Computing\nSubmission type: Abstract submi
+ ssion\nContent: See the official source for submission requirements.\n\nN
+ otes: 23:59 AoE means the cutoff is 14:00 on the following day in Central
+  European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\
+ n\nOfficial source: https://qplconference.org/\nVerified: 2026-12-20T22:5
+ 6:31Z
+URL:https://qplconference.org/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2431,20 +2519,37 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:qpl-2027-proceedings-paper@conference-deadlines
-DTSTAMP:20261213T230830Z
-LAST-MODIFIED:20261213T230830Z
-SEQUENCE:0
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
 SUMMARY:QPL 2027 — Proceedings paper
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 DESCRIPTION:Community: Quantum Computing\nSubmission type: Proceedings pa
- per\nContent: See the official source for submission requirements.\n\nNot
- es: The official page states February 19\, 2027 without a time\; normaliz
- ed to 23:59 AoE. 23:59 AoE means the cutoff is 14:00 on the following day
-  in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET
- \, UTC+1).\n\nOfficial source: https://qplconference.org/\nVerified: 2026
- -12-13T23:08:30Z
+ per\nContent: 5–12 page paper using EPTCS style\n\nNotes: The official 
+ page states February 19\, 2027 without a time\; normalized to 23:59 AoE. 
+ 23:59 AoE means the cutoff is 14:00 on the following day in Central Europ
+ ean summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOff
+ icial source: https://qplconference.org/\nVerified: 2026-12-20T22:56:31Z
 URL:https://qplconference.org/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-nano-2027-full-paper@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:4
+SUMMARY:IEEE NANO 2027 — Full paper
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+DESCRIPTION:Community: Nanotech\nSubmission type: Full paper\nContent: Se
+ e the official source for submission requirements.\n\nNotes: The official
+  site states the date without a time\; normalized to 23:59 AoE. 23:59 AoE
+  means the cutoff is 14:00 on the following day in Central European summe
+ r time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial sou
+ rce: https://2027.ieeenano.org/\nVerified: 2026-12-20T22:56:31Z
+URL:https://2027.ieeenano.org/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2527,24 +2632,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ieee-nano-2027-full-paper@conference-deadlines
-DTSTAMP:20261005T084956Z
-LAST-MODIFIED:20261005T084956Z
-SEQUENCE:3
-SUMMARY:IEEE NANO 2027 — Full paper
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
-DESCRIPTION:Community: Nanotech\nSubmission type: Full paper\nContent: Se
- e the official source for submission requirements.\n\nNotes: No official 
- time was stated\; normalized to 23:59 AoE. 23:59 AoE means the cutoff is 
- 14:00 on the following day in Central European summer time (CEST\, UTC+2)
- \, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: https://2027.iee
- enano.org/\nVerified: 2026-10-05T08:49:56Z
-URL:https://2027.ieeenano.org/
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:qpl-2027-contributed-talk@conference-deadlines
 DTSTAMP:20260818T130625Z
 LAST-MODIFIED:20260818T130625Z
@@ -2566,21 +2653,20 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:icmla-2027-special-track-proposal@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
-SEQUENCE:0
-SUMMARY:ICMLA 2027 (PLACEHOLDER) — Special-track proposal
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:ICMLA 2027 — Special-track proposal
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Special-
  track proposal\nContent: See the official source for submission requireme
- nts.\n\nNotes: PLACEHOLDER: projected from the official 2026 deadline at 
- 2026-03-08T23:59:00-07:00\; this is not a confirmed 2027 date and the off
- icial source below is historical.\n\nOfficial source: https://www.icmla-c
- onference.org/icmla26/callforpapers.html\nVerified: 2026-09-28T08:00:00Z
-URL:https://www.icmla-conference.org/icmla26/callforpapers.html
+ nts.\n\nNotes: No additional notes.\n\nOfficial source: https://www.icmla
+ -conference.org/icmla27/callforpapers.html\nVerified: 2026-12-20T22:56:31
+ Z
+URL:https://www.icmla-conference.org/icmla27/callforpapers.html
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fdg-2027-late-breaking-short-paper@conference-deadlines
@@ -2671,6 +2757,24 @@ DESCRIPTION:Community: Design Automation\nSubmission type: Contest — fi
   UTC+1).\n\nOfficial source: https://github.com/ABKGroup/ISPD27-Contest\n
  Verified: 2026-10-11T22:07:57Z
 URL:https://github.com/ABKGroup/ISPD27-Contest
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:xai-2027-late-breaking-result@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:XAI World Conference 2027 — Late-breaking result
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Late-bre
+ aking result\nContent: See the official source for submission requirement
+ s.\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day in 
+ Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, U
+ TC+1).\n\nOfficial source: https://xaiworldconference.com/2027/important-
+ dates/\nVerified: 2026-12-20T22:56:31Z
+URL:https://xaiworldconference.com/2027/important-dates/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2772,6 +2876,25 @@ TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:ieee-nano-2027-presentation-only-abstract@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:IEEE NANO 2027 — Presentation-only abstract
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+DESCRIPTION:Community: Nanotech\nSubmission type: Presentation-only abstr
+ act\nContent: One-page abstract using the official word template\; tables
+  and figures may fit within the page\n\nNotes: The official site states t
+ he date without a time\; normalized to 23:59 AoE. 23:59 AoE means the cut
+ off is 14:00 on the following day in Central European summer time (CEST\,
+  UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: https://2
+ 027.ieeenano.org/\nVerified: 2026-12-20T22:56:31Z
+URL:https://2027.ieeenano.org/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sc-2027-technical-paper@conference-deadlines
 DTSTAMP:20261213T230830Z
 LAST-MODIFIED:20261213T230830Z
@@ -2847,22 +2970,38 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ieee-nano-2027-presentation-only-abstract@conference-deadlines
-DTSTAMP:20261005T084956Z
-LAST-MODIFIED:20261005T084956Z
+UID:xai-2027-doctoral-proposal@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:0
-SUMMARY:IEEE NANO 2027 — Presentation-only abstract
-DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270409
-DESCRIPTION:Community: Nanotech\nSubmission type: Presentation-only abstr
- act\nContent: One-page abstract using the official word template\; tables
-  and figures may fit within the page\n\nNotes: No official time was state
- d\; normalized to 23:59 AoE. Final abstract modifications are due May 30\
- , 2027. 23:59 AoE means the cutoff is 14:00 on the following day in Centr
- al European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1)
- .\n\nOfficial source: https://2027.ieeenano.org/\nVerified: 2026-10-05T08
- :49:56Z
-URL:https://2027.ieeenano.org/
+SUMMARY:XAI World Conference 2027 — Doctoral proposal
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Doctoral
+  proposal\nContent: See the official source for submission requirements.\
+ n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day in Cen
+ tral European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+
+ 1).\n\nOfficial source: https://xaiworldconference.com/2027/important-dat
+ es/\nVerified: 2026-12-20T22:56:31Z
+URL:https://xaiworldconference.com/2027/important-dates/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:xai-2027-demonstration@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:XAI World Conference 2027 — Demonstration
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Demonstr
+ ation\nContent: See the official source for submission requirements.\n\nN
+ otes: 23:59 AoE means the cutoff is 14:00 on the following day in Central
+  European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\
+ n\nOfficial source: https://xaiworldconference.com/2027/important-dates/\
+ nVerified: 2026-12-20T22:56:31Z
+URL:https://xaiworldconference.com/2027/important-dates/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3065,16 +3204,34 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:icmla-2027-regular-paper@conference-deadlines
-DTSTAMP:20261213T230830Z
-LAST-MODIFIED:20261213T230830Z
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
 SEQUENCE:2
 SUMMARY:ICMLA 2027 — Regular paper
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Regular 
- paper\nContent: See the official source for submission requirements.\n\nN
- otes: No additional notes.\n\nOfficial source: https://www.icmla-conferen
- ce.org/icmla27/callforpapers.html\nVerified: 2026-12-13T23:08:30Z
+ paper\nContent: Up to 8 pages in IEEE double-column format\n\nNotes: No a
+ dditional notes.\n\nOfficial source: https://www.icmla-conference.org/icm
+ la27/callforpapers.html\nVerified: 2026-12-20T22:56:31Z
+URL:https://www.icmla-conference.org/icmla27/callforpapers.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:icmla-2027-workshop-paper@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:ICMLA 2027 — Workshop paper
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Workshop
+  paper\nContent: See the official source for submission requirements.\n\n
+ Notes: 23:59 AoE means the cutoff is 14:00 on the following day in Centra
+ l European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).
+ \n\nOfficial source: https://www.icmla-conference.org/icmla27/callforpape
+ rs.html\nVerified: 2026-12-20T22:56:31Z
 URL:https://www.icmla-conference.org/icmla27/callforpapers.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -3261,6 +3418,24 @@ TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:icmla-2027-special-session-paper@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:0
+SUMMARY:ICMLA 2027 — Special-session paper
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Special-
+ session paper\nContent: See the official source for submission requiremen
+ ts.\n\nNotes: 23:59 AoE means the cutoff is 14:00 on the following day in
+  Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, 
+ UTC+1).\n\nOfficial source: https://www.icmla-conference.org/icmla27/call
+ forpapers.html\nVerified: 2026-12-20T22:56:31Z
+URL:https://www.icmla-conference.org/icmla27/callforpapers.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:fedcsis-2027-industrial-track-proposal@conference-deadlines
 DTSTAMP:20261019T060139Z
 LAST-MODIFIED:20261019T060139Z
@@ -3417,28 +3592,6 @@ TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:oopsla-2027-round-2-artifact@conference-deadlines
-DTSTAMP:20260928T080000Z
-LAST-MODIFIED:20260928T080000Z
-SEQUENCE:0
-SUMMARY:OOPSLA 2027 (PLACEHOLDER) — Artifact — round 2
-DTSTART;VALUE=DATE:20270723
-DTEND;VALUE=DATE:20270724
-DESCRIPTION:Community: Software Engineering\nSubmission type: Artifact 
- — round 2\nContent: See the official source for submission requirements
- .\n\nNotes: PLACEHOLDER: projected from the official 2026 deadline at 202
- 6-07-23T23:59:00-12:00\; this is not a confirmed 2027 date and the offici
- al source below is historical. 23:59 AoE means the cutoff is 14:00 on the
-  following day in Central European summer time (CEST\, UTC+2)\, or 13:00 
- in winter (CET\, UTC+1).\n\nOfficial source: https://conf.researchr.org/t
- rack/splash-2026/splash-2026-artifact-evaluation\nVerified: 2026-09-28T08
- :00:00Z
-URL:https://conf.researchr.org/track/splash-2026/splash-2026-artifact-eva
- luation
-TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:sc-2027-poster@conference-deadlines
 DTSTAMP:20261213T230830Z
 LAST-MODIFIED:20261213T230830Z
@@ -3471,6 +3624,24 @@ DESCRIPTION:Community: Super Computing\nSubmission type: Doctoral showcas
  fficial source: https://sc27.supercomputing.org/all-dates-deadlines/\nVer
  ified: 2026-12-13T23:08:30Z
 URL:https://sc27.supercomputing.org/all-dates-deadlines/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:oopsla-2027-round-2-artifact@conference-deadlines
+DTSTAMP:20261220T225631Z
+LAST-MODIFIED:20261220T225631Z
+SEQUENCE:1
+SUMMARY:OOPSLA 2027 — Artifact — round 2
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+DESCRIPTION:Community: Software Engineering\nSubmission type: Artifact 
+ — round 2\nContent: Stable artifact URL with DOI\n\nNotes: 23:59 AoE me
+ ans the cutoff is 14:00 on the following day in Central European summer t
+ ime (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source
+ : https://2027.splashcon.org/track/splash-2027-artifact-evaluation\nVerif
+ ied: 2026-12-20T22:56:31Z
+URL:https://2027.splashcon.org/track/splash-2027-artifact-evaluation
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
