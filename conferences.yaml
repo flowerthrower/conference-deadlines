@@ -184,7 +184,7 @@ conferences:
           - regular-paper
           - special-session-paper
           - tutorial-paper
-        verified_at: 2026-11-01T22:57:02Z
+        verified_at: 2026-12-27T22:59:17Z
       - id: deadline-1
         url: https://www.ismvl.org/mvl26_CFP.html
         title: Official ISMVL 2026 call for papers
@@ -328,6 +328,14 @@ conferences:
         covers:
           - regular-paper
         verified_at: 2026-08-18T13:06:25Z
+      - id: official-2027
+        url: https://services.conferences.computer.org/2027/qsw-2027/qsw-cfp/
+        title: Official IEEE QSW 2027 call for papers
+        edition: "2027"
+        status: current
+        covers:
+          - regular-paper
+        verified_at: 2026-12-27T22:59:17Z
   - id: qce
     community: Quantum Computing
     name: QCE
@@ -437,6 +445,7 @@ conferences:
     aliases:
       - QCTiP
     monitored_submissions:
+      talk-registration: Talk registration
       talk: Talk
       poster: Poster
     official_sources:
@@ -456,6 +465,16 @@ conferences:
           - talk
           - poster
         verified_at: 2026-10-05T08:49:56Z
+      - id: official-2027
+        url: https://2027.qctip.com/
+        title: Official QCTiP 2027 submission dates
+        edition: "2027"
+        status: current
+        covers:
+          - talk-registration
+          - talk
+          - poster
+        verified_at: 2026-12-27T22:59:17Z
   - id: aps-march-meeting
     community: Quantum Computing
     name: APS March Meeting
@@ -1223,6 +1242,7 @@ conferences:
     aliases:
       - Euromicro Conference on Digital System Design
     monitored_submissions:
+      abstract-registration: Abstract submission
       regular-paper: Regular paper
       short-paper: Short paper
       work-in-progress-paper: Work-in-progress paper
@@ -1244,6 +1264,15 @@ conferences:
         covers:
           - regular-paper
         verified_at: 2026-08-18T13:06:25Z
+      - id: official-2027
+        url: https://dsd-seaa.com/dsd2027/
+        title: Official DSD 2027 call for papers
+        edition: "2027"
+        status: current
+        covers:
+          - abstract-registration
+          - regular-paper
+        verified_at: 2026-12-27T22:59:17Z
   - id: eurosense
     community: Sensors
     name: EuroSense
@@ -2718,22 +2747,22 @@ deadlines:
       - special-session-paper
       - tutorial-paper
     label: Regular, special-session, and tutorial papers
-    deadline_at: 2026-12-08T23:59:00-12:00
+    deadline_at: 2026-12-15T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
     content: Up to 6 pages in PDF format with a 50–100 word abstract
-    sequence: 3
-    notes: Deadline extended from November 1. No official time was stated; normalized to 23:59 AoE.
+    sequence: 4
+    notes: Official extended date; normalized to 23:59 AoE.
   - id: ismvl-2027-abstract-registration
     conference: ismvl
     edition: "2027"
     submissions:
       - abstract-registration
-    deadline_at: 2026-12-01T23:59:00-12:00
+    deadline_at: 2026-12-08T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
-    sequence: 1
-    notes: No official time was stated; normalized to 23:59 AoE.
+    sequence: 2
+    notes: Official extended date; normalized to 23:59 AoE.
   - id: iwls-2027-regular-paper
     conference: iwls
     edition: "2027"
@@ -2772,12 +2801,12 @@ deadlines:
     edition: "2027"
     submissions:
       - regular-paper
-    deadline_at: 2027-03-22T23:59:00-12:00
+    deadline_at: 2027-03-03T23:59:00-12:00
     timezone: AoE (UTC-12)
-    source: deadline-1
-    placeholder:
-      based_on_edition: "2026"
-      based_on_deadline_at: 2026-03-22T23:59:00-12:00
+    source: official-2027
+
+    sequence: 1
+    notes: The official site gives a date without a time; normalized to 23:59 AoE.
   - id: qce-2027-technical-paper
     conference: qce
     edition: "2027"
@@ -2861,25 +2890,32 @@ deadlines:
     edition: "2027"
     submissions:
       - talk
-    deadline_at: 2027-01-11T23:59:00-12:00
+    deadline_at: 2027-01-12T23:59:00-12:00
     timezone: AoE (UTC-12)
-    source: deadline-1
-    content: Full technical manuscript and self-contained 3-page extended abstract (previous-edition requirement)
-    placeholder:
-      based_on_edition: "2026"
-      based_on_deadline_at: 2026-01-11T23:59:00-12:00
+    source: official-2027
+
+    sequence: 1
+    notes: The official site gives a date without a time; normalized to 23:59 AoE.
+  - id: qctip-2027-talk-registration
+    conference: qctip
+    edition: "2027"
+    submissions:
+      - talk-registration
+    deadline_at: 2027-01-08T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official-2027
+    notes: The official site gives a date without a time; normalized to 23:59 AoE.
   - id: qctip-2027-poster
     conference: qctip
     edition: "2027"
     submissions:
       - poster
-    deadline_at: 2027-01-25T23:59:00-12:00
+    deadline_at: 2027-01-26T23:59:00-12:00
     timezone: AoE (UTC-12)
-    source: deadline-1
-    content: 1–3 page abstract (previous-edition requirement)
-    placeholder:
-      based_on_edition: "2026"
-      based_on_deadline_at: 2026-01-25T23:59:00-12:00
+    source: official-2027
+
+    sequence: 1
+    notes: The official site gives a date without a time; normalized to 23:59 AoE.
   - id: sc-2027-technical-paper
     conference: sc
     edition: "2027"
@@ -3102,13 +3138,21 @@ deadlines:
     edition: "2027"
     submissions:
       - regular-paper
-    deadline_at: 2027-06-01T23:59:00-12:00
+    deadline_at: 2027-05-12T23:59:00-12:00
     timezone: AoE (UTC-12)
-    source: deadline-1
-    content: Up to 8 pages, with up to 2 paid extra pages (previous-edition requirement)
-    placeholder:
-      based_on_edition: "2026"
-      based_on_deadline_at: 2026-06-01T23:59:00-12:00
+    source: official-2027
+
+    sequence: 1
+    notes: The official site gives a date without a time; normalized to 23:59 AoE.
+  - id: dsd-2027-abstract
+    conference: dsd
+    edition: "2027"
+    submissions:
+      - abstract-registration
+    deadline_at: 2027-05-05T23:59:00-12:00
+    timezone: AoE (UTC-12)
+    source: official-2027
+    notes: The official site gives a date without a time; normalized to 23:59 AoE.
   - id: radarconf-2027-regular-paper
     conference: radarconf
     edition: "2027"
@@ -3217,11 +3261,11 @@ deadlines:
     conference: ddecs
     edition: "2027"
     submissions:
-      - regular-paper
+      - abstract-registration
     deadline_at: 2027-01-08T23:59:00-12:00
     timezone: AoE (UTC-12)
     source: official
-    sequence: 1
+    sequence: 2
     label: Title and abstract
     notes: The official site states January 8, 2027 without a time; normalized to 23:59 AoE.
   - id: ddecs-2027-full-paper
@@ -4251,6 +4295,16 @@ history:
     from: 2027-01-07T23:59:00-12:00
     to: 2026-12-29T23:59:00-12:00
     source: artifact
+  - deadline: ismvl-2027-regular-paper
+    detected_at: 2026-12-27T22:59:17Z
+    from: 2026-12-08T23:59:00-12:00
+    to: 2026-12-15T23:59:00-12:00
+    source: official
+  - deadline: ismvl-2027-abstract-registration
+    detected_at: 2026-12-27T22:59:17Z
+    from: 2026-12-01T23:59:00-12:00
+    to: 2026-12-08T23:59:00-12:00
+    source: official
 conflicts:
   - id: dac-2027-research-manuscript-date
     conference: dac

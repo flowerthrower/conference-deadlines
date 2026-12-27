@@ -1365,24 +1365,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ismvl-2027-abstract-registration@conference-deadlines
-DTSTAMP:20261101T225702Z
-LAST-MODIFIED:20261101T225702Z
-SEQUENCE:1
-SUMMARY:ISMVL 2027 — Abstract registration
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DESCRIPTION:Community: Design Automation\nSubmission type: Abstract regis
- tration\nContent: See the official source for submission requirements.\n\
- nNotes: No official time was stated\; normalized to 23:59 AoE. 23:59 AoE 
- means the cutoff is 14:00 on the following day in Central European summer
-  time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial sour
- ce: https://mvl.jpn.org/ISMVL2027/cfp.php\nVerified: 2026-11-01T22:57:02Z
-URL:https://mvl.jpn.org/ISMVL2027/cfp.php
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:fedcsis-2027-special-session-proposal@conference-deadlines
 DTSTAMP:20261019T060139Z
 LAST-MODIFIED:20261019T060139Z
@@ -1575,20 +1557,19 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ismvl-2027-regular-paper@conference-deadlines
-DTSTAMP:20261101T225702Z
-LAST-MODIFIED:20261101T225702Z
-SEQUENCE:3
-SUMMARY:ISMVL 2027 — Regular\, special-session\, and tutorial papers
+UID:ismvl-2027-abstract-registration@conference-deadlines
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:2
+SUMMARY:ISMVL 2027 — Abstract registration
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DESCRIPTION:Community: Design Automation\nSubmission type: Regular\, spec
- ial-session\, and tutorial papers\nContent: Up to 6 pages in PDF format w
- ith a 50–100 word abstract\n\nNotes: Deadline extended from November 1.
-  No official time was stated\; normalized to 23:59 AoE. 23:59 AoE means t
- he cutoff is 14:00 on the following day in Central European summer time (
- CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: htt
- ps://mvl.jpn.org/ISMVL2027/cfp.php\nVerified: 2026-11-01T22:57:02Z
+DESCRIPTION:Community: Design Automation\nSubmission type: Abstract regis
+ tration\nContent: See the official source for submission requirements.\n\
+ nNotes: Official extended date\; normalized to 23:59 AoE. 23:59 AoE means
+  the cutoff is 14:00 on the following day in Central European summer time
+  (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: h
+ ttps://mvl.jpn.org/ISMVL2027/cfp.php\nVerified: 2026-12-27T22:59:17Z
 URL:https://mvl.jpn.org/ISMVL2027/cfp.php
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1627,6 +1608,25 @@ DESCRIPTION:Community: Computer Architecture\nSubmission type: Industrial
  n winter (CET\, UTC+1).\n\nOfficial source: https://iscaconf.org/isca2027
  /submit/industry.php\nVerified: 2026-10-26T00:04:50Z
 URL:https://iscaconf.org/isca2027/submit/industry.php
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ismvl-2027-regular-paper@conference-deadlines
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:4
+SUMMARY:ISMVL 2027 — Regular\, special-session\, and tutorial papers
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DESCRIPTION:Community: Design Automation\nSubmission type: Regular\, spec
+ ial-session\, and tutorial papers\nContent: Up to 6 pages in PDF format w
+ ith a 50–100 word abstract\n\nNotes: Official extended date\; normalize
+ d to 23:59 AoE. 23:59 AoE means the cutoff is 14:00 on the following day 
+ in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\
+ , UTC+1).\n\nOfficial source: https://mvl.jpn.org/ISMVL2027/cfp.php\nVeri
+ fied: 2026-12-27T22:59:17Z
+URL:https://mvl.jpn.org/ISMVL2027/cfp.php
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1797,10 +1797,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:qctip-2027-talk-registration@conference-deadlines
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:0
+SUMMARY:QCTIP 2027 — Talk registration
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:Community: Quantum Computing\nSubmission type: Talk registrat
+ ion\nContent: See the official source for submission requirements.\n\nNot
+ es: The official site gives a date without a time\; normalized to 23:59 A
+ oE. 23:59 AoE means the cutoff is 14:00 on the following day in Central E
+ uropean summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\
+ nOfficial source: https://2027.qctip.com/\nVerified: 2026-12-27T22:59:17Z
+URL:https://2027.qctip.com/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ddecs-2027-regular-paper@conference-deadlines
 DTSTAMP:20261101T225702Z
 LAST-MODIFIED:20261101T225702Z
-SEQUENCE:1
+SEQUENCE:2
 SUMMARY:DDECS 2027 — Title and abstract
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -1905,27 +1923,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:qctip-2027-talk@conference-deadlines
-DTSTAMP:20261005T084956Z
-LAST-MODIFIED:20261005T084956Z
-SEQUENCE:0
-SUMMARY:QCTIP 2027 (PLACEHOLDER) — Talk
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-DESCRIPTION:Community: Quantum Computing\nSubmission type: Talk\nContent:
-  Full technical manuscript and self-contained 3-page extended abstract (p
- revious-edition requirement)\n\nNotes: PLACEHOLDER: projected from the of
- ficial 2026 deadline at 2026-01-11T23:59:00-12:00\; this is not a confirm
- ed 2027 date and the official source below is historical. 23:59 AoE means
-  the cutoff is 14:00 on the following day in Central European summer time
-  (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: h
- ttps://qctipconf.github.io/qctip_2026/submission\nVerified: 2026-10-05T08
- :49:56Z
-URL:https://qctipconf.github.io/qctip_2026/submission
-TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:ispd-2027-contest-alpha-submission@conference-deadlines
 DTSTAMP:20261011T220757Z
 LAST-MODIFIED:20261011T220757Z
@@ -1976,6 +1973,24 @@ DESCRIPTION:Community: Computer Science\nSubmission type: Abstract-only s
  ET\, UTC+1).\n\nOfficial source: https://www.fdg2027.org/authorinformatio
  n.html\nVerified: 2026-09-28T08:00:00Z
 URL:https://www.fdg2027.org/authorinformation.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:qctip-2027-talk@conference-deadlines
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:1
+SUMMARY:QCTIP 2027 — Talk
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DESCRIPTION:Community: Quantum Computing\nSubmission type: Talk\nContent:
+  See the official source for submission requirements.\n\nNotes: The offic
+ ial site gives a date without a time\; normalized to 23:59 AoE. 23:59 AoE
+  means the cutoff is 14:00 on the following day in Central European summe
+ r time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial sou
+ rce: https://2027.qctip.com/\nVerified: 2026-12-27T22:59:17Z
+URL:https://2027.qctip.com/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2149,23 +2164,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:qctip-2027-poster@conference-deadlines
-DTSTAMP:20261005T084956Z
-LAST-MODIFIED:20261005T084956Z
-SEQUENCE:0
-SUMMARY:QCTIP 2027 (PLACEHOLDER) — Poster
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:1
+SUMMARY:QCTIP 2027 — Poster
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 DESCRIPTION:Community: Quantum Computing\nSubmission type: Poster\nConten
- t: 1–3 page abstract (previous-edition requirement)\n\nNotes: PLACEHOLD
- ER: projected from the official 2026 deadline at 2026-01-25T23:59:00-12:0
- 0\; this is not a confirmed 2027 date and the official source below is hi
- storical. 23:59 AoE means the cutoff is 14:00 on the following day in Cen
- tral European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+
- 1).\n\nOfficial source: https://qctipconf.github.io/qctip_2026/submission
- \nVerified: 2026-10-05T08:49:56Z
-URL:https://qctipconf.github.io/qctip_2026/submission
+ t: See the official source for submission requirements.\n\nNotes: The off
+ icial site gives a date without a time\; normalized to 23:59 AoE. 23:59 A
+ oE means the cutoff is 14:00 on the following day in Central European sum
+ mer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOfficial s
+ ource: https://2027.qctip.com/\nVerified: 2026-12-27T22:59:17Z
+URL:https://2027.qctip.com/
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:oopsla-2027-round-1-artifact@conference-deadlines
@@ -2632,6 +2645,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:qsw-2027-regular-paper@conference-deadlines
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:1
+SUMMARY:QSW 2027 — Regular paper
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+DESCRIPTION:Community: Quantum Computing\nSubmission type: Regular paper\
+ nContent: See the official source for submission requirements.\n\nNotes: 
+ The official site gives a date without a time\; normalized to 23:59 AoE. 
+ 23:59 AoE means the cutoff is 14:00 on the following day in Central Europ
+ ean summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOff
+ icial source: https://services.conferences.computer.org/2027/qsw-2027/qsw
+ -cfp/\nVerified: 2026-12-27T22:59:17Z
+URL:https://services.conferences.computer.org/2027/qsw-2027/qsw-cfp/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:qpl-2027-contributed-talk@conference-deadlines
 DTSTAMP:20260818T130625Z
 LAST-MODIFIED:20260818T130625Z
@@ -2777,26 +2809,6 @@ DESCRIPTION:Community: Artificial Intelligence\nSubmission type: Late-bre
 URL:https://xaiworldconference.com/2027/important-dates/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:qsw-2027-regular-paper@conference-deadlines
-DTSTAMP:20260818T130625Z
-LAST-MODIFIED:20260818T130625Z
-SEQUENCE:0
-SUMMARY:QSW 2027 (PLACEHOLDER) — Regular paper
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-DESCRIPTION:Community: Quantum Computing\nSubmission type: Regular paper\
- nContent: See the official source for submission requirements.\n\nNotes: 
- PLACEHOLDER: projected from the official 2026 deadline at 2026-03-22T23:5
- 9:00-12:00\; this is not a confirmed 2027 date and the official source be
- low is historical. 23:59 AoE means the cutoff is 14:00 on the following d
- ay in Central European summer time (CEST\, UTC+2)\, or 13:00 in winter (C
- ET\, UTC+1).\n\nOfficial source: https://services.conferences.computer.or
- g/2026/info-for-authors/\nVerified: 2026-08-18T13:06:25Z
-URL:https://services.conferences.computer.org/2026/info-for-authors/
-TRANSP:TRANSPARENT
-STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-abstract-registration@conference-deadlines
@@ -3165,6 +3177,25 @@ TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:dsd-2027-abstract@conference-deadlines
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:0
+SUMMARY:DSD 2027 — Abstract submission
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+DESCRIPTION:Community: Design Automation\nSubmission type: Abstract submi
+ ssion\nContent: See the official source for submission requirements.\n\nN
+ otes: The official site gives a date without a time\; normalized to 23:59
+  AoE. 23:59 AoE means the cutoff is 14:00 on the following day in Central
+  European summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\
+ n\nOfficial source: https://dsd-seaa.com/dsd2027/\nVerified: 2026-12-27T2
+ 2:59:17Z
+URL:https://dsd-seaa.com/dsd2027/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-sensors-2027-tutorial-proposal@conference-deadlines
 DTSTAMP:20260928T080000Z
 LAST-MODIFIED:20260928T080000Z
@@ -3184,6 +3215,25 @@ URL:https://ieee-sensors.org/wp-content/uploads/2023/07/sensors26-cfp_web
  -02.pdf
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:dsd-2027-regular-paper@conference-deadlines
+DTSTAMP:20261227T225917Z
+LAST-MODIFIED:20261227T225917Z
+SEQUENCE:1
+SUMMARY:DSD 2027 — Regular paper
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+DESCRIPTION:Community: Design Automation\nSubmission type: Regular paper\
+ nContent: See the official source for submission requirements.\n\nNotes: 
+ The official site gives a date without a time\; normalized to 23:59 AoE. 
+ 23:59 AoE means the cutoff is 14:00 on the following day in Central Europ
+ ean summer time (CEST\, UTC+2)\, or 13:00 in winter (CET\, UTC+1).\n\nOff
+ icial source: https://dsd-seaa.com/dsd2027/\nVerified: 2026-12-27T22:59:1
+ 7Z
+URL:https://dsd-seaa.com/dsd2027/
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fedcsis-2027-regular-paper@conference-deadlines
@@ -3334,26 +3384,6 @@ DESCRIPTION:Community: Computer Architecture\nSubmission type: Workshop o
  13:00 in winter (CET\, UTC+1).\n\nOfficial source: https://microarch.org/
  micro59/submit/workshops.php\nVerified: 2026-09-28T08:00:00Z
 URL:https://microarch.org/micro59/submit/workshops.php
-TRANSP:TRANSPARENT
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:dsd-2027-regular-paper@conference-deadlines
-DTSTAMP:20260818T130625Z
-LAST-MODIFIED:20260818T130625Z
-SEQUENCE:0
-SUMMARY:DSD 2027 (PLACEHOLDER) — Regular paper
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-DESCRIPTION:Community: Design Automation\nSubmission type: Regular paper\
- nContent: Up to 8 pages\, with up to 2 paid extra pages (previous-edition
-  requirement)\n\nNotes: PLACEHOLDER: projected from the official 2026 dea
- dline at 2026-06-01T23:59:00-12:00\; this is not a confirmed 2027 date an
- d the official source below is historical. 23:59 AoE means the cutoff is 
- 14:00 on the following day in Central European summer time (CEST\, UTC+2)
- \, or 13:00 in winter (CET\, UTC+1).\n\nOfficial source: https://dsd-seaa
- .com/dsd2026/\nVerified: 2026-08-18T13:06:25Z
-URL:https://dsd-seaa.com/dsd2026/
 TRANSP:TRANSPARENT
 STATUS:TENTATIVE
 END:VEVENT
